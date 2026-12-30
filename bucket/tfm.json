@@ -1,13 +1,13 @@
 {
-    "version": "0.2.0",
+    "version": "0.2.1",
     "description": "Two-panel terminal file manager in the spirit of FAR",
     "homepage": "https://github.com/pbeast/tfm",
     "license": "MIT",
     "notes": "Windows support is early: the Recycle Bin isn't supported yet, so tfm can only delete permanently.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pbeast/tfm/releases/download/v0.2.0/tfm-windows-x64.zip",
-            "hash": "b3f2fa73075b8683d8ec33d7ae03bce7a8ab9973e7624e14bbbd96e5c8be7a4b"
+            "url": "https://github.com/pbeast/tfm/releases/download/v0.2.1/tfm-windows-x64.zip",
+            "hash": "195398ad343482bfa5764340e29f355ead6b8c1d4b33d2a63a42901bad7988cd"
         }
     },
     "bin": "tfm.exe"

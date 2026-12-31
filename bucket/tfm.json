@@ -1,12 +1,12 @@
 {
-    "version": "0.3.1",
+    "version": "0.3.2",
     "description": "Two-panel terminal file manager in the spirit of FAR",
     "homepage": "https://github.com/pbeast/tfm",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pbeast/tfm/releases/download/v0.3.1/tfm-windows-x64.zip",
-            "hash": "a28f688ded2f526969125f450a9b9476ab34e3425c4bf76514d44966e340f590"
+            "url": "https://github.com/pbeast/tfm/releases/download/v0.3.2/tfm-windows-x64.zip",
+            "hash": "264f6f83ef635081afa0c12e257a997cd6a7d9b102a58c1be084cb7c6a78af4e"
         }
     },
     "bin": "tfm.exe"
